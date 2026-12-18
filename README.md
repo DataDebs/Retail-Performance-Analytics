@@ -355,7 +355,8 @@ Each dashboard page provides a different perspective on the company's sales oper
 
 ### Page 5: EDA and Trend Analysis
 
-[Insert EDA and Trend Analysis Screenshot Here]
+[<img width="879" height="497" alt="image" src="https://github.com/user-attachments/assets/f89f0ae5-3a2c-4019-8da6-4edae25f9f97" />
+]
 
 ## 9. Project Limitations
 
