@@ -318,13 +318,14 @@ The analysis focuses on the following areas:
 
 **Key Findings:**
 
-The actual findings from the completed analysis will be presented here, supported by relevant dashboard visuals and numerical evidence.
-
-1. [Insert your first major business finding.]
-2. [Insert your second major business finding.]
-3. [Insert your third major business finding.]
-4. [Insert your fourth major business finding.]
-5. [Insert your fifth major business finding.]
+•	Trade-Flow Nigeria generated total revenue of ₦214.45 million from 4,500 orders, with a Gross Profit of ₦74.26 million and a Gross Profit Margin of 34.63%, indicating healthy profitability.
+•	The company achieved only 18.76% of its sales target, suggesting a significant gap between actual performance and planned revenue.
+•	Year-over-Year (YoY) Revenue Growth was 47.20%, showing strong improvement compared to the previous year despite missing the sales target.
+•	Beverages was the highest-performing product category, contributing approximately ₦85 million in revenue, while Health & Wellness recorded the lowest sales.
+•	Chivita 100% Orange 1L emerged as the top-selling product by revenue (about ₦15.3 million).
+•	Lagos generated the highest regional revenue (approximately ₦44.69 million), while Ibadan recorded the lowest among the five regions.
+•	Sule Maikano was identified as the best-performing sales representative based on total revenue generated.
+•	Exploratory Data Analysis (EDA) showed that most order values are concentrated at the lower end of the distribution, with a few high-value transactions acting as outliers. The rolling 12-month revenue trend remained relatively stable with slight upward movement over time.
 
 These findings will provide management with a clearer understanding of business performance and areas that may require attention or improvement.
 
@@ -336,19 +337,21 @@ Each dashboard page provides a different perspective on the company's sales oper
 
 ### Page 1: Executive Summary
 
-[Insert Executive Summary Dashboard Screenshot Here]
+[<img width="873" height="494" alt="AICA 3" src="https://github.com/user-attachments/assets/7dff7ac9-12d7-4627-af03-f3dee0971e17" />]
 
 ### Page 2: Regional and Customer Analysis
 
-[Insert Regional and Customer Analysis Screenshot Here]
+[<img width="878" height="492" alt="AICA 2" src="https://github.com/user-attachments/assets/add7ea42-f513-4305-8b4c-bcd0815b35d8" />]
 
 ### Page 3: Product Performance
 
-[Insert Product Performance Dashboard Screenshot Here]
+[<img width="880" height="491" alt="AICA 4" src="https://github.com/user-attachments/assets/b612e8d6-bdfa-4b94-9e64-dbb99a05ebc0" />
+]
 
 ### Page 4: Sales Team and Time Intelligence
 
-[Insert Sales Team and Time Intelligence Screenshot Here]
+[<img width="878" height="497" alt="AICA 1" src="https://github.com/user-attachments/assets/f673f91f-85c1-4905-9592-73b27accdd98" />
+]
 
 ### Page 5: EDA and Trend Analysis
 
@@ -357,16 +360,13 @@ Each dashboard page provides a different perspective on the company's sales oper
 ## 9. Project Limitations
 
 Although this project provides a comprehensive analysis of TradeFlow Nigeria's sales performance, certain limitations should be considered when interpreting the findings.
-
-1. **Simulated Dataset:** The analysis is based on simulated business data rather than actual sales records from a real FMCG company. Therefore, the findings represent the dataset's characteristics and should not be interpreted as actual company performance.
-
-2. **Limited Data Sources:** The analysis is restricted to the five datasets provided: Sales, Products, Customers, SalesReps, and Targets. Additional information, such as inventory levels, operating expenses, marketing activities, and supply chain costs, could provide a broader understanding of business performance.
-
-3. **Historical Data Analysis:** The dashboard primarily focuses on analyzing available historical sales information. The trends identified should not automatically be interpreted as guarantees of future performance.
-
-4. **Data Quality Considerations:** The original datasets contain intentional data quality issues. Although data cleaning and transformation techniques are applied, the treatment of missing or inconsistent information may influence certain analytical results.
-
-5. **Limited Business Context:** Since TradeFlow Nigeria is a fictional company, some business decisions and operational circumstances cannot be fully validated against real-world company information.
+1. **Historical Data Analysis:** The analysis is based only on historical sales data and does not account for external factors such as inflation, competitor actions, seasonal events, or supply chain disruptions.
+2.	Sales targets appear significantly higher than actual revenue, resulting in a low Target Achievement percentage; this may reflect the structure of the sample dataset rather than actual business performance.
+3.	Forecasting and trend analysis are limited by the available time period and should be interpreted as indicative rather than predictive.
+4. **Simulated Dataset:** The analysis is based on simulated business data rather than actual sales records from a real FMCG company. Therefore, the findings represent the dataset's characteristics and should not be interpreted as actual company performance.
+5. **Limited Data Sources:** The analysis is restricted to the five datasets provided: Sales, Products, Customers, Sales_Reps, and Targets. Additional information, such as inventory levels, operating expenses, marketing activities, and supply chain costs, could provide a broader understanding of business performance.
+6. **Data Quality Considerations:** The original datasets contain intentional data quality issues. Although data cleaning and transformation techniques are applied, the treatment of missing or inconsistent information may influence certain analytical results.
+7. **Limited Business Context:** Since TradeFlow Nigeria is a fictional company, some business decisions and operational circumstances cannot be fully validated against real-world company information.
 
 These limitations are important when interpreting the results and considering how the analysis could be expanded in a real business environment.
 
@@ -393,4 +393,5 @@ Ultimately, this project demonstrates the practical application of data analytic
 - **Primary Tool:** Microsoft Power BI
 - **Project Type:** Individual Capstone Project
 - **Program:** AI Community Africa – Data Analysis Track
-9. Generate Actionable Business Insights: Translate analytical findings into useful information that can support strategic planning and business decision-making.
+
+Thank you
